@@ -1,0 +1,8 @@
+pageObjects\locators\LoginPageLocators.class
+pageObjects\LoginPage.class
+utilities\DriverManager.class
+pageObjects\BasePage.class
+runners\RunCucumberTest.class
+utilities\ConfigReader.class
+stepDefinitions\AuthenticationSteps.class
+hooks\Hooks.class
